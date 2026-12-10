@@ -1,0 +1,77 @@
+/* Scan result screen: probability badge, highlighted text, layer bars. */
+
+/* The Signature 0-100% Probability Badge */
+.badge-probability {
+  background: var(--color-gold-badge);
+  color: var(--color-gold-badge-text);
+  border-radius: 8px;
+  padding: 6px 14px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(197, 155, 39, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.badge-probability .prob-num {
+  font-weight: 800;
+  font-size: 16px;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.badge-probability .prob-label {
+  font-size: 11px;
+  font-weight: 600;
+  opacity: 0.95;
+  text-transform: lowercase;
+}
+
+/* Reader Highlighted Segments */
+.seg {
+  font: inherit;
+  line-height: 1.85;
+  border: 0;
+  border-bottom: 3px solid var(--color-gold);
+  background: var(--color-gold-light);
+  color: var(--color-text-main);
+  cursor: pointer;
+  padding: 2px 4px;
+  border-radius: 2px;
+  transition: all 0.15s ease;
+}
+
+.seg:hover {
+  background: #FDE68A;
+  border-bottom-color: var(--color-gold-dark);
+}
+
+.seg.selected {
+  background: var(--color-gold-active) !important;
+  border-bottom: 3px solid var(--color-primary) !important;
+  font-weight: 600;
+  box-shadow: 0 0 0 2px var(--color-gold-glow);
+}
+
+/* Layer Progress Bar */
+.layer-bar-track {
+  display: block;
+  height: 8px;
+  border-radius: 99px;
+  background: #EAE2E4;
+  margin: 10px 0;
+  overflow: hidden;
+}
+
+.layer-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: 99px;
+  background: var(--color-primary);
+  transition: width 0.4s ease;
+}
+
+.card.layer-card:hover .layer-bar-fill {
+  background: var(--color-gold);
+}

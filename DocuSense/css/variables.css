@@ -1,0 +1,41 @@
+
+
+:root {
+  /* Deep Maroon Palette (Faithful to Picture 1 & 2) */
+  --color-primary: #4A121D;
+  --color-primary-dark: #350C14;
+  --color-primary-hover: #5A1624;
+  --color-primary-light: #F5EBED;
+  --color-primary-subtle: #FAF2F4;
+  --color-hero-bg: #4A121D;
+
+  /* Academic Gold Palette (Faithful to Picture 1) */
+  --color-gold: #C59B27;
+  --color-gold-hover: #D4AF37;
+  --color-gold-dark: #A37E1C;
+  --color-gold-light: #FEF7E6;
+  --color-gold-border: #C59B27;
+  --color-gold-active: #FCD34D;
+  --color-gold-badge: #C99E39;
+  --color-gold-badge-text: #4A121D;
+  --color-gold-glow: rgba(197, 155, 39, 0.25);
+
+  /* Clean Neutrals & Surfaces */
+  --color-bg-page: #F7F8F9;
+  --color-bg-card: #FFFFFF;
+  --color-text-main: #181415;
+  --color-text-muted: #665D60;
+  --color-text-on-maroon: #FFFFFF;
+  --color-text-sub-on-maroon: #EBD8DC;
+  --color-border: #E2D9DB;
+  --color-border-input: #9E9194;
+  --color-border-dashed: #9E9194;
+
+  /* Radii & Shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-card: 0 4px 20px rgba(0, 0, 0, 0.05);
+  --shadow-elevated: 0 10px 30px rgba(74, 18, 29, 0.12);
+}

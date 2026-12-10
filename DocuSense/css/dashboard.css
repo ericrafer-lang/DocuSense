@@ -1,0 +1,114 @@
+/* Dashboard: Open/Delete buttons and the weekly chart. */
+
+/* ----------------------------------------------------
+   TABLE ACTION BUTTONS: OPEN & DELETE
+   ---------------------------------------------------- */
+.btn-action-open {
+  font: 700 14px 'Manrope', sans-serif;
+  min-height: 34px;
+  min-width: 72px;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: none;
+  background: var(--color-primary);
+  color: #FFFFFF;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2.5px 0 #D99B26;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+
+.btn-action-open:hover {
+  background: #D99B26;
+  color: #181415;
+  box-shadow: 0 2.5px 0 #B8801A;
+  transform: translateY(-1px);
+}
+
+.btn-action-open:active {
+  transform: translateY(1.5px);
+  box-shadow: 0 1px 0 #B8801A;
+}
+
+/* Featured / Active row gold variant (Picture row 1) */
+.btn-action-open.featured {
+  background: #D99B26;
+  color: #181415;
+  box-shadow: 0 2.5px 0 #B8801A;
+  font-weight: 800;
+}
+
+.btn-action-open.featured:hover {
+  background: #E5A836;
+  box-shadow: 0 2.5px 0 #9E6B10;
+  transform: translateY(-1px);
+}
+
+.btn-action-open.featured:active {
+  transform: translateY(1.5px);
+  box-shadow: 0 1px 0 #9E6B10;
+}
+
+.btn-action-delete {
+  font: 700 14px 'Manrope', sans-serif;
+  min-height: 34px;
+  min-width: 72px;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: none;
+  background: var(--color-primary);
+  color: #FFFFFF;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2.5px 0 #D99B26;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+
+.btn-action-delete:hover {
+  background: #601423;
+  color: #FFFFFF;
+  box-shadow: 0 2.5px 0 #E5A836;
+  transform: translateY(-1px);
+}
+
+.btn-action-delete:active {
+  transform: translateY(1.5px);
+  box-shadow: 0 1px 0 #D99B26;
+}
+
+/* Weekly Chart Bar */
+.week-bar-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  justify-content: flex-end;
+  height: 100%;
+  cursor: pointer;
+  position: relative;
+}
+
+.week-bar {
+  width: 72%;
+  border-radius: 6px 6px 0 0;
+  background: var(--color-primary);
+  transition: all 0.25s ease;
+}
+
+.week-bar-container:hover .week-bar {
+  background: var(--color-gold);
+  transform: scaleY(1.05);
+  box-shadow: 0 4px 10px var(--color-gold-glow);
+}
+
+.week-bar-container:hover .mono {
+  color: var(--color-gold-dark);
+  font-weight: 700;
+}

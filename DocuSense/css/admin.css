@@ -1,0 +1,104 @@
+/* Admin user directory. */
+
+/* ----------------------------------------------------
+   ADMIN USER DIRECTORY 
+   ---------------------------------------------------- */
+.admin-banner {
+  width: 100%;
+  background: var(--color-primary);
+  border-radius: 14px;
+  box-shadow: 0 4px 0 #D99B26;
+  padding: 18px 28px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+  color: #FFFFFF;
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.4px;
+}
+
+.admin-banner-sep {
+  color: #FFFFFF;
+  opacity: 0.95;
+  font-size: 19px;
+  margin: 0 2px;
+}
+
+.admin-table-card {
+  width: 100%;
+  background: #FFFFFF;
+  border: 1px solid #ECE4E6;
+  border-top: 5px solid #D99B26;
+  border-radius: 20px;
+  padding: 24px 28px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+  margin-top: 6px;
+}
+
+.admin-table-card table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table-card th {
+  font-size: 13px;
+  font-weight: 800;
+  color: #181415;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  padding: 14px 16px;
+  border-bottom: 2.5px solid #D99B26;
+  text-align: left;
+}
+
+.admin-table-card td {
+  padding: 16px 16px;
+  border-bottom: 1px solid #F0EAEB;
+  font-size: 14.5px;
+  vertical-align: middle;
+}
+
+.admin-table-card tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-inp {
+  font: 500 14.5px 'Manrope', sans-serif;
+  height: 46px;
+  width: 100%;
+  min-width: 180px;
+  max-width: 260px;
+  padding: 0 16px;
+  border: 1.5px solid #D5CED0;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: #181415;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.admin-inp:focus {
+  border: 2px solid #D99B26;
+  box-shadow: 0 0 0 3px rgba(217, 155, 38, 0.2);
+}
+
+.admin-sel {
+  font: 600 14.5px 'Manrope', sans-serif;
+  height: 46px;
+  min-width: 140px;
+  padding: 0 16px;
+  border: 1.5px solid #D5CED0;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: #181415;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.admin-sel:focus {
+  border: 2px solid #D99B26;
+  box-shadow: 0 0 0 3px rgba(217, 155, 38, 0.2);
+}

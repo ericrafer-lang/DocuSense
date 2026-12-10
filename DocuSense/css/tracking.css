@@ -1,0 +1,107 @@
+/* Subject grouping, progress cards, filters, weights, archive badges, hero significance. */
+
+/* ---------- Filters ---------- */
+.filters { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
+.sel {
+  font: 600 14.5px 'Manrope', sans-serif;
+  min-height: 44px; padding: 0 14px;
+  border: 1px solid var(--color-border-input); border-radius: 10px;
+  background: #FFFFFF; color: var(--color-text-main); cursor: pointer; outline: none;
+}
+.sel:focus { border-color: var(--color-gold); box-shadow: 0 0 0 3px var(--color-gold-glow); }
+
+/* ---------- Subject groups ---------- */
+.subj-group { margin-bottom: 22px; }
+.subj-head {
+  display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px;
+  padding: 10px 0 8px; border-bottom: 2.5px solid var(--color-gold); margin-bottom: 4px;
+}
+.subj-code { font-family: 'IBM Plex Mono', monospace; font-weight: 700; color: var(--color-gold-dark); font-size: 14px; }
+.subj-name { font-weight: 800; font-size: 17px; color: var(--color-primary); }
+
+.chip {
+  display: inline-flex; align-items: center; padding: 2px 10px; margin: 2px 4px 2px 0;
+  border-radius: 99px; font-size: 12px; font-weight: 700;
+  background: var(--color-primary-light); color: var(--color-primary); border: 1px solid #EAE0E2;
+}
+
+/* ---------- Progress cards ---------- */
+.prog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; }
+.prog-card { padding: 18px 20px; text-align: left; font-family: inherit; color: var(--color-text-main); display: block; }
+button.prog-card { cursor: pointer; border-width: 2px; }
+.prog-card.subj-pick:hover, .prog-card.subj-pick.on { border-color: var(--color-gold); background: var(--color-gold-light); }
+.prog-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 10px; }
+.prog-code { font-family: 'IBM Plex Mono', monospace; font-weight: 700; font-size: 12.5px; color: var(--color-gold-dark); }
+.prog-name { font-weight: 800; font-size: 16px; color: var(--color-primary); }
+.prog-count { font-size: 13.5px; margin: 6px 0 8px; color: var(--color-text-muted); }
+.prog-count strong { color: var(--color-text-main); }
+.prog-track { height: 10px; border-radius: 99px; background: #EAE2E4; overflow: hidden; margin-bottom: 12px; }
+.prog-fill { display: block; height: 100%; background: var(--color-gold); border-radius: 99px; transition: width 0.4s ease; }
+.prog-meta { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; font-size: 13px; color: var(--color-text-muted); margin-top: 6px; }
+.prog-meta b { color: var(--color-text-main); }
+
+.status { font-size: 11.5px; font-weight: 800; padding: 3px 10px; border-radius: 99px; white-space: nowrap; }
+.status-good { background: #DCFCE7; color: #166534; }
+.status-mid { background: #FEF9C3; color: #854D0E; }
+.status-bad { background: #FFE4E8; color: #9F1239; }
+.status-none { background: #EEE9EA; color: #665D60; }
+
+.trend { font-size: 12.5px; font-weight: 700; white-space: nowrap; }
+.trend.up { color: #9F1239; }
+.trend.down { color: #166534; }
+.trend.flat { color: var(--color-text-muted); }
+
+/* ---------- Stat tiles ---------- */
+.tiles { display: flex; gap: 12px; flex-wrap: wrap; }
+.tile { flex: 1 1 130px; background: var(--color-primary-subtle); border: 1px solid #EFE3E6; border-radius: 12px; padding: 14px 16px; }
+.tile-val { font-size: 26px; font-weight: 700; color: var(--color-primary); line-height: 1.1; }
+.tile-lbl { font-size: 12.5px; font-weight: 700; color: var(--color-text-muted); margin-top: 4px; }
+.tile-sub { margin-top: 4px; }
+
+/* ---------- Score history bars ---------- */
+.hist { display: flex; gap: 14px; align-items: flex-end; min-height: 170px; overflow-x: auto; padding: 4px 4px 0; }
+.hist-col { display: flex; flex-direction: column; align-items: center; justify-content: flex-end; gap: 4px; min-width: 56px; }
+.hist-bar { width: 34px; border-radius: 6px 6px 0 0; }
+
+/* ---------- Weights (emphasis) ---------- */
+.wt-badge {
+  display: inline-flex; align-items: center; padding: 3px 12px; border-radius: 99px;
+  background: var(--color-gold-badge); color: var(--color-gold-badge-text);
+  font-weight: 800; font-size: 14px; box-shadow: 0 2px 6px rgba(197, 155, 39, 0.35);
+}
+.wt-badge.sm { font-size: 11.5px; padding: 2px 9px; margin-left: 6px; vertical-align: middle; box-shadow: none; }
+.wt-bar { display: flex; gap: 4px; margin-bottom: 18px; border-radius: 10px; overflow: hidden; }
+.wt-seg { display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 12px 6px; color: #FFFFFF; min-width: 0; }
+.wt-pct { font-weight: 800; font-size: 20px; line-height: 1.1; }
+.wt-name { font-size: 12px; font-weight: 700; opacity: 0.95; }
+.wt-0 { background: #4A121D; }
+.wt-1 { background: #6B1A2A; }
+.wt-2 { background: #A37E1C; }
+.wt-3 { background: #8A5A12; }
+.wt-table td, .wt-table th { padding: 10px 12px; }
+.wt-total td { font-weight: 800; border-top: 2px solid var(--color-gold); background: var(--color-gold-light); }
+
+/* ---------- Archive ---------- */
+.dl { display: inline-flex; padding: 3px 12px; border-radius: 99px; font-size: 12.5px; font-weight: 800; background: #EEE9EA; color: #4A121D; }
+.dl.warn { background: #FFE4E8; color: #9F1239; }
+
+/* ---------- Admin matrix ---------- */
+.yes { color: #166534; font-weight: 800; font-size: 18px; }
+.no { color: #B8AEB1; }
+
+/* ---------- Login page: significance and register ---------- */
+.sig-item { display: flex; flex-direction: column; gap: 2px; padding: 9px 0 9px 14px; border-left: 3px solid #D99B26; margin-bottom: 8px; }
+.sig-item strong { color: #FFFFFF; font-size: 14.5px; }
+.sig-item span { color: var(--color-text-sub-on-maroon); font-size: 13.5px; line-height: 1.5; }
+.reg-subjects { display: flex; flex-direction: column; gap: 8px; }
+.reg-sub { display: flex; align-items: center; gap: 10px; font-size: 14.5px; font-weight: 600; cursor: pointer; }
+.reg-sub input { width: 18px; height: 18px; accent-color: #4A121D; }
+.demo-box { margin-top: 22px; padding: 10px 14px; border: 1px dashed #BDB1B4; border-radius: 10px; font-size: 12.5px; color: var(--color-text-muted); }
+.demo-box summary { cursor: pointer; font-weight: 700; }
+.demo-box div { margin-top: 6px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; }
+
+/* ---------- Compact tables (student history has 11 columns) ---------- */
+table.compact th, table.compact td { padding: 10px 7px; font-size: 13px; }
+table.compact th { font-size: 11.5px; letter-spacing: 0.3px; }
+table.compact .pill { white-space: nowrap; font-size: 12px; padding: 3px 9px; }
+table.compact .btn-action-open { min-width: 56px; padding: 0 12px; }

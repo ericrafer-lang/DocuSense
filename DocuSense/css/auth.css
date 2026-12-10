@@ -1,0 +1,113 @@
+/* Log in, Create account and Reset password screens. */
+
+/* ----------------------------------------------------
+   LOGIN & AUTH CARD 
+   ---------------------------------------------------- */
+.auth-card {
+  width: 100%;
+  max-width: 430px;
+  background: #FFFFFF;
+  border-radius: 24px;
+  border: 1.5px solid #ECE4E6;
+  border-top: 5px solid #D99B26;
+  padding: 36px 30px 28px 30px;
+  box-shadow: 0 10px 32px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+.auth-title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #181415;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.5px;
+  line-height: 1.15;
+}
+
+.auth-subtitle {
+  font-size: 15px;
+  font-weight: 500;
+  color: #665D60;
+  margin: 0 0 18px 0;
+}
+
+.auth-lbl {
+  display: block;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: #181415;
+  margin: 18px 0 8px;
+}
+
+.auth-inp {
+  font: 500 15px 'Manrope', sans-serif;
+  height: 48px;
+  width: 100%;
+  padding: 0 16px;
+  border: 1.5px solid #D5CED0;
+  border-radius: 12px;
+  background: #FFFFFF;
+  color: #181415;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.auth-inp::placeholder {
+  color: #8C8285;
+  opacity: 1;
+  font-weight: 400;
+}
+
+.auth-inp:focus {
+  border-color: #D99B26;
+  box-shadow: 0 0 0 3px rgba(217, 155, 38, 0.2);
+}
+
+.auth-btn-primary {
+  font: 700 16px 'Manrope', sans-serif;
+  width: 100%;
+  height: 48px;
+  border-radius: 12px;
+  border: none;
+  background: var(--color-primary);
+  color: #FFFFFF;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 24px;
+  transition: all 0.15s ease;
+  letter-spacing: -0.2px;
+}
+
+.auth-btn-primary:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+.auth-btn-primary:active {
+  transform: translateY(0);
+}
+
+.auth-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.auth-link {
+  font: 800 14px 'Manrope', sans-serif;
+  background: none;
+  border: none;
+  color: #181415;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.15s ease;
+}
+
+.auth-link:hover {
+  color: var(--color-primary);
+}
